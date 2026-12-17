@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-17 | 1 | 5 | 1 | 0 | 2 | 17 |
-| 90d | 2026-09-17 | 1 | 6 | 2 | 0 | 2 | 17 |
-| last180d | 2026-06-19 | 1 | 6 | 2 | 0 | 3 | 21 |
-| 360d | 2025-12-21 | 2 | 11 | 4 | 3 | 9 | 57 |
-| last720d | 2024-12-26 | 2 | 12 | 5 | 6 | 18 | 65 |
+| 30d | 2026-11-17 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-18 | 1 | 5 | 1 | 0 | 2 | 17 |
+| 90d | 2026-09-18 | 1 | 6 | 2 | 0 | 2 | 17 |
+| last180d | 2026-06-20 | 1 | 6 | 2 | 0 | 3 | 21 |
+| 360d | 2025-12-22 | 2 | 11 | 4 | 3 | 9 | 57 |
+| last720d | 2024-12-27 | 2 | 12 | 5 | 6 | 18 | 65 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for hstr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:12:45Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:09:09Z._
