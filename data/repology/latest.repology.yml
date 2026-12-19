@@ -1,64 +1,3 @@
-- repo: epel_7
-  srcname: hstr
-  visiblename: hstr
-  version: "1.19"
-  origversion: 1.19-1.el7
-  status: outdated
-  summary: Suggest box like shell history completion
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-- repo: epel_8
-  srcname: hstr
-  visiblename: hstr
-  version: "3.1"
-  origversion: 3.1-1.el8
-  status: outdated
-  summary: Suggest box like shell history completion
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: alpine_3_17
-  subrepo: community
-  srcname: hstr
-  binname: hstr-doc
-  visiblename: hstr-doc
-  version: "2.5"
-  origversion: 2.5-r0
-  status: outdated
-  summary: Bash and ZSH shell history suggest box (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: hstr
-  binname: hstr-bash-completion
-  visiblename: hstr-bash-completion
-  version: "2.5"
-  origversion: 2.5-r0
-  status: outdated
-  summary: Bash completions for hstr
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: community
-  srcname: hstr
-  binname: hstr
-  visiblename: hstr
-  version: "2.5"
-  origversion: 2.5-r0
-  status: outdated
-  summary: Bash and ZSH shell history suggest box
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: hstr
@@ -320,6 +259,45 @@
   licenses:
     - Apache-2.0
 - repo: alpine_3_24
+  subrepo: community
+  srcname: hstr
+  binname: hstr-doc
+  visiblename: hstr-doc
+  version: "3.2"
+  origversion: 3.2-r0
+  status: outdated
+  summary: Bash and ZSH shell history suggest box (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: hstr
+  binname: hstr
+  visiblename: hstr
+  version: "3.2"
+  origversion: 3.2-r0
+  status: outdated
+  summary: Bash and ZSH shell history suggest box
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: hstr
+  binname: hstr-bash-completion
+  visiblename: hstr-bash-completion
+  version: "3.2"
+  origversion: 3.2-r0
+  status: outdated
+  summary: Bash completions for hstr
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
   subrepo: community
   srcname: hstr
   binname: hstr-doc
@@ -408,14 +386,14 @@
   binname: hstr
   visiblename: hstr
   version: "3.3"
-  origversion: 3.3-2
+  origversion: 3.3-3
   status: newest
   summary: Bash and Zsh shell history suggest box - easily view, navigate, search and manage your command history.
   maintainers:
     - itsme@aur
     - fastgar@aur
   licenses:
-    - Apache
+    - Apache-2.0
 - repo: aur
   srcname: hstr-git
   binname: hstr-git
@@ -473,9 +451,9 @@
   binnames:
     - hstr
   visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
+  version: "3.3"
+  origversion: 3.3+ds-1
+  status: newest
   maintainers:
     - epsilon@debian.org
   categories:
@@ -486,9 +464,9 @@
   binnames:
     - hstr
   visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
+  version: "3.3"
+  origversion: 3.3+ds-1
+  status: newest
   maintainers:
     - epsilon@debian.org
   categories:
@@ -525,13 +503,35 @@
   binnames:
     - hstr
   visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
+  version: "3.3"
+  origversion: 3.3+ds-1
+  status: newest
   maintainers:
     - epsilon@debian.org
   categories:
     - misc
+- repo: epel_7
+  srcname: hstr
+  visiblename: hstr
+  version: "1.19"
+  origversion: 1.19-1.el7
+  status: outdated
+  summary: Suggest box like shell history completion
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: epel_8
+  srcname: hstr
+  visiblename: hstr
+  version: "3.1"
+  origversion: 3.1-1.el8
+  status: outdated
+  summary: Suggest box like shell history completion
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
 - repo: epel_9
   srcname: hstr
   binnames:
@@ -547,6 +547,22 @@
     - Apache-2.0
   categories:
     - Unspecified
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "2.5"
+  origversion: 2.5-1
+  status: outdated
+  summary: Suggest box like shell history completion
+  maintainers:
+    - alexander@mezon.ru
+  licenses:
+    - ASL 2.0
+  categories:
+    - Terminals
 - repo: epel_10
   srcname: hstr
   binnames:
@@ -556,22 +572,6 @@
   visiblename: hstr
   version: "3.1"
   origversion: 3.1-4.el10_0
-  status: outdated
-  summary: Suggest box like shell history completion
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: hstr
-  binnames:
-    - hstr
-    - hstr-debuginfo
-    - hstr-debugsource
-  visiblename: hstr
-  version: "3.1"
-  origversion: 3.1-1.fc39
   status: outdated
   summary: Suggest box like shell history completion
   licenses:
@@ -732,9 +732,9 @@
   binnames:
     - hstr
   visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
+  version: "3.3"
+  origversion: 3.3+ds-1
+  status: newest
   maintainers:
     - epsilon@debian.org
   categories:
@@ -831,6 +831,17 @@
   version: "3.1"
   origversion: null
   status: outdated
+  summary: Shell history suggest box - easily view, navigate, search and use your command history
+  maintainers:
+    - mail@beyermatthias.de
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: hstr
+  visiblename: hstr
+  version: "3.3"
+  origversion: null
+  status: newest
   summary: Shell history suggest box - easily view, navigate, search and use your command history
   maintainers:
     - mail@beyermatthias.de
@@ -944,29 +955,13 @@
   binnames:
     - hstr
   visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
+  version: "3.3"
+  origversion: 3.3+ds-1
+  status: newest
   maintainers:
     - epsilon@debian.org
   categories:
     - misc
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "2.5"
-  origversion: 2.5-1
-  status: outdated
-  summary: Suggest box like shell history completion
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - ASL 2.0
-  categories:
-    - Terminals
 - repo: rosa_13
   subrepo: contrib/release
   srcname: hstr
@@ -1099,11 +1094,11 @@
   binnames:
     - hstr
   visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1build3
-  status: outdated
+  version: "3.3"
+  origversion: 3.3+ds-1
+  status: newest
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
+    - epsilon@debian.org
   categories:
     - universe/misc
 - repo: void_x86_64
