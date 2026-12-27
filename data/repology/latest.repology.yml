@@ -1,3 +1,116 @@
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "3.1"
+  origversion: 3.1+ds-1
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "2.3"
+  origversion: 2.3+ds-1
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "3.1"
+  origversion: 3.1+ds-1
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "2.6"
+  origversion: 2.6+ds-1
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "3.1"
+  origversion: 3.1+ds-1
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "3.3"
+  origversion: 3.3+ds-1
+  status: newest
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - misc
+- repo: epel_7
+  srcname: hstr
+  visiblename: hstr
+  version: "1.19"
+  origversion: 1.19-1.el7
+  status: outdated
+  summary: Suggest box like shell history completion
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: epel_8
+  srcname: hstr
+  visiblename: hstr
+  version: "3.1"
+  origversion: 3.1-1.el8
+  status: outdated
+  summary: Suggest box like shell history completion
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: pardus_21
+  subrepo: main
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "2.3"
+  origversion: 2.3+ds-1
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - misc
 - repo: alpine_3_18
   subrepo: community
   srcname: hstr
@@ -180,6 +293,19 @@
     - jakub@jirutka.cz
   licenses:
     - Apache-2.0
+- repo: parrot
+  subrepo: parrot/main
+  srcname: hstr
+  binnames:
+    - hstr
+  visiblename: hstr
+  version: "3.1"
+  origversion: 3.1+ds-1
+  status: outdated
+  maintainers:
+    - epsilon@debian.org
+  categories:
+    - misc
 - repo: alpine_3_22
   subrepo: community
   srcname: hstr
@@ -510,28 +636,6 @@
     - epsilon@debian.org
   categories:
     - misc
-- repo: epel_7
-  srcname: hstr
-  visiblename: hstr
-  version: "1.19"
-  origversion: 1.19-1.el7
-  status: outdated
-  summary: Suggest box like shell history completion
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-- repo: epel_8
-  srcname: hstr
-  visiblename: hstr
-  version: "3.1"
-  origversion: 3.1-1.el8
-  status: outdated
-  summary: Suggest box like shell history completion
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: epel_9
   srcname: hstr
   binnames:
@@ -547,22 +651,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "2.5"
-  origversion: 2.5-1
-  status: outdated
-  summary: Suggest box like shell history completion
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - ASL 2.0
-  categories:
-    - Terminals
 - repo: epel_10
   srcname: hstr
   binnames:
@@ -858,110 +946,22 @@
     - mail@beyermatthias.de
   licenses:
     - Apache-2.0
-- repo: pardus_21
-  subrepo: main
+- repo: rosa_2019_1
+  subrepo: contrib/release
   srcname: hstr
   binnames:
     - hstr
   visiblename: hstr
-  version: "2.3"
-  origversion: 2.3+ds-1
+  version: "2.5"
+  origversion: 2.5-1
   status: outdated
+  summary: Suggest box like shell history completion
   maintainers:
-    - epsilon@debian.org
+    - alexander@mezon.ru
+  licenses:
+    - ASL 2.0
   categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "2.3"
-  origversion: 2.3+ds-1
-  status: outdated
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "2.6"
-  origversion: 2.6+ds-1
-  status: outdated
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "3.1"
-  origversion: 3.1+ds-1
-  status: outdated
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: hstr
-  binnames:
-    - hstr
-  visiblename: hstr
-  version: "3.3"
-  origversion: 3.3+ds-1
-  status: newest
-  maintainers:
-    - epsilon@debian.org
-  categories:
-    - misc
+    - Terminals
 - repo: rosa_13
   subrepo: contrib/release
   srcname: hstr
@@ -1101,6 +1101,31 @@
     - epsilon@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: hstr
+  binname: hstr
+  visiblename: hstr
+  version: "3.3"
+  origversion: 3.3-3
+  status: newest
+  summary: Bash and Zsh shell history suggest box - easily view, navigate, search and manage your command history.
+  maintainers:
+    - itsme@aur
+    - fastgar@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: hstr-git
+  binname: hstr-git
+  visiblename: hstr-git
+  version: 2.3.r3.g6507ac7
+  origversion: 2.3.r3.g6507ac7-1
+  status: rolling
+  summary: Bash and Zsh shell history suggest box - easily view, navigate, search and manage your command history
+  maintainers:
+    - willemw@aur
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: hstr
