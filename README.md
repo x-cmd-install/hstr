@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 1 | 5 | 1 | 0 | 2 | 5 |
-| 90d | 2026-09-29 | 1 | 5 | 1 | 0 | 2 | 17 |
-| last180d | 2026-07-01 | 1 | 6 | 2 | 0 | 3 | 21 |
-| 360d | 2026-01-02 | 2 | 11 | 4 | 3 | 9 | 57 |
-| last720d | 2025-01-07 | 2 | 12 | 5 | 6 | 18 | 65 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 5 | 1 | 0 | 2 | 0 |
+| 90d | 2026-09-30 | 1 | 5 | 1 | 0 | 2 | 0 |
+| last180d | 2026-07-02 | 1 | 6 | 2 | 0 | 3 | 0 |
+| 360d | 2026-01-03 | 2 | 11 | 4 | 3 | 9 | 0 |
+| last720d | 2025-01-08 | 2 | 12 | 5 | 6 | 18 | 65 |
 
 ## Release assets
 
@@ -77,23 +77,6 @@ Lowest-scoring checks:
 | [hstr-3.3.0-tarball.tgz](https://github.com/dvorka/hstr/releases/download/v3.3/hstr-3.3.0-tarball.tgz) | 177.8 KiB | `native/unknown` |
 | [hstr_3.3.0-1_amd64.deb](https://github.com/dvorka/hstr/releases/download/v3.3/hstr_3.3.0-1_amd64.deb) | 33.0 KiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **90** distros on [repology.org](https://repology.org/project/hstr). **14** are ✅ on the latest upstream release, **74** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.3` | ✅ latest |
-| Debian 14 | `3.3` | ✅ latest |
-| Debian 13 | `3.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.1` | ⚠️ outdated |
-| Homebrew | `3.3.0` | ✅ latest |
-| Fedora rawhide | `3.1` | ⚠️ outdated |
-| Nix unstable | `3.3` | ✅ latest |
-| Void | `3.2` | ⚠️ outdated |
-| Alpine edge | `3.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for hstr lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hstr` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +86,4 @@ Install metadata for hstr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:47:11Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:09:29Z._
